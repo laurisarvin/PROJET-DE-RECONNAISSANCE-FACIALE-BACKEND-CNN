@@ -1,0 +1,19 @@
+# Flask et extensions
+ Flask
+flask-cors
+Werkzeug
+
+# Deep Learning
+tensorflow
+keras
+
+# Traitement d'images
+Pillow
+opencv-python
+
+# Utilitaires
+numpy
+pandas
+
+# API et sérialisation
+python-multipart
